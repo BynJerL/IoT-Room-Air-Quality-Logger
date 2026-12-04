@@ -1,5 +1,7 @@
 # IoT Room Air Quality Logger
 ![Cover](./assets/cover.png)
+*Note: This repository contains the system architecture and design documentation for the IoT Room Air Quality Logger. The firmware and backend source code are kept in a private repository.*
+
 
 ## Tech Stacks
 - **Hardware & Firmware**: ``Embedded C++ (Arduino), ESP32, Embedded Peripheral Integration``
