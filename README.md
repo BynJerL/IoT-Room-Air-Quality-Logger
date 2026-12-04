@@ -32,7 +32,7 @@ _This project is actively maintained and intended for long-term deployment, with
 
 ## License & Attribution
 
-[![License: CC BY 4.0](https://licensebuttons.net)](https://creativecommons.org)
+[![License: CC BY 4.0](https://licensebuttons.net/d/cc.png)](https://creativecommons.org)
 
 This architecture and documentation are licensed under the **Creative Commons Attribution 4.0 International License ([CC BY 4.0](https://creativecommons.org))**.
 
