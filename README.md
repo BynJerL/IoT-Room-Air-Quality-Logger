@@ -19,11 +19,11 @@ This is an IoT air quality monitoring system built as an integral component of m
 ![Netowrk](./architecture-diagram/network.png)
 
 ## Key Features
-- Comprehensive Environmental & System Monitoring: Tracks temperature, humidity, barometric pressure, TVOC, eCO₂, and ambient light, alongside device heartbeat status and network telemetry (RSSI and upload latency). 
-- Configurable Network Connectivity: Supports adjustable local network settings for flexible deployment.
-- Cloud Database Integration: Streams sensor readings directly to Firebase Realtime Database for persistent storage.
-- Real-Time Local Dashboard: Displays live readings and interactive trend graphs covering the past hour of measurements.
-- Home Lab API & Alerts: Exposes a local API for home network integration, currently connected to a Telegram bot that dispatches automated air quality alerts.
+- **Comprehensive Environmental & System Monitoring**: Tracks temperature, humidity, barometric pressure, TVOC, eCO₂, and ambient light, alongside device heartbeat status and network telemetry (RSSI and upload latency). 
+- **Configurable Network Connectivity**: Supports adjustable local network settings for flexible deployment.
+- **Cloud Database Integration**: Streams sensor readings directly to Firebase Realtime Database for persistent storage.
+- **Real-Time Local Dashboard**: Displays live readings and interactive trend graphs covering the past hour of measurements.
+- **Home Lab API & Alerts**: Exposes a local API for home network integration, currently connected to a Telegram bot that dispatches automated air quality alerts.
 
 ## Project Milestones
 - Successfully established reliable data transmission to Firebase Realtime Database.
